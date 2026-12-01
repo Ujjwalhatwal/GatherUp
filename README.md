@@ -1,0 +1,2 @@
+## GatherUp
+# Event Management Application
